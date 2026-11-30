@@ -4,7 +4,7 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197438&exte
 #EXTINF:-1 tvg-name="TRT 1" group-title="Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="TRT 2" group-title="Ulusal",TRT 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196688&extension=ts&play_token=xSvgymKo8X
+https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="ATV" group-title="Ulusal",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-name="BEYAZ TV" group-title="Ulusal",BEYAZ TV
@@ -40,7 +40,7 @@ https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="HABER GLOBAL" group-title="Haber",HABER GLOBAL
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197268&extension=ts&play_token=tGkC8erhpz
 #EXTINF:-1 tvg-name="CNN TÜRK" group-title="Haber",CNN TÜRK
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197260&extension=ts&play_token=UJ6cx8th1N
+https://sweet-truth-729d.han686314.workers.dev/?url=https://helga.iptv2022.com/cnn_turk/index.m3u8
 #EXTINF:-1 tvg-name="TV NET" group-title="Haber",TV NET
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197257&extension=ts&play_token=hQlsXbvuXH
 #EXTINF:-1 tvg-name="24" group-title="Haber",24
@@ -65124,6 +65124,8 @@ https://load.prectv63.lol/hls/12/oldmovierepair/24e9d54af9f70dc48dc469e5bb3c0a89
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/8/cdn801/35547c4e08f7db5b601cfcf177d0b9f3173719734312.mp4/index.m3u8?token=K-BcONDeUnnAbRxufD0Uzw&tms=1777146750
+#EXTINF:-1 tvg-id="KayiTV.tr@SD" tvg-name="Kayi TV (1080p)" group-title="Diğer",Kayi TV (1080p)
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/9b699d550bf24d0bbce01939b8f377ab.jpg" tvg-name="Kayıkçı" group-title="Diğer",Kayıkçı
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -70374,6 +70376,8 @@ https://load.prectv63.lol/hls/6/cdn2/load/cdn100/Filmler/EscapefromMogadishu.mp4
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/10/cdn32/f1980faec4cebc90d543c56c968694d5171252628011.mp4/index.m3u8?token=6Pf2GmpIplEeS6bqWQomXg&tms=1777146753
+#EXTINF:-1 tvg-id="MojTV.tr@SD" tvg-name="Moj TV (1080p)" group-title="Diğer",Moj TV (1080p)
+https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="mojin-kayip-efsane" tvg-logo="https://winter-violet-eb52.efendikral54.workers.dev/img/jetfilmizle.net/uploads/films/2015/m/mojin-kayip-efsane-poster-medium.webp" tvg-name="Mojin Kayip Efsane" group-title="Diğer",Mojin Kayip Efsane
 https://pixeldrain.com/api/file/jqZXPYoJ
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2015/m/mojin-kayip-efsane-poster-medium.webp" tvg-name="Mojin: Kayıp Efsane (PixelDrain)" group-title="Diğer",Mojin: Kayıp Efsane (PixelDrain)
