@@ -77,16 +77,32 @@ https://tjktv-live.tjk.org/tjktv_1080p.m3u8
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=708&extension=ts&play_token=9HxnbsQNIJ
 #EXTINF:-1 tvg-name="EUROSPORT 2" group-title="Spor",EUROSPORT 2
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=707&extension=ts&play_token=2mg4QJgGT9
+#EXTINF:-1 tvg-name="NBA TV" group-title="Spor",NBA TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/67
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Ssport.png" tvg-name="S SPORT" group-title="Spor",S SPORT
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=712&extension=ts&play_token=7rAaz1UJiX
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Ssport.png" tvg-name="S SPORT 2" group-title="Spor",S SPORT 2
+#EXTINF:-1 tvg-name="S SPORT 2" group-title="Spor",S SPORT 2
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=711&extension=ts&play_token=ROKTmEEyZj
+#EXTINF:-1 tvg-name="SPORTS TV" group-title="Spor",SPORTS TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/59
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/sporsmart.png" tvg-name="SPOR SMART" group-title="Spor",SPOR SMART
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=713&extension=ts&play_token=QWIXpgpYhS
 #EXTINF:-1 tvg-name="SPOR SMART 2" group-title="Spor",SPOR SMART 2
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18631&extension=ts&play_token=B2l3zE1IqA
 #EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-name="BEIN SPORTS 1" group-title="Spor",BEIN SPORTS 1
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
+#EXTINF:-1 tvg-name="BEIN SPORTS 2" group-title="Spor",BEIN SPORTS 2
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116675
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Spor",BEIN SPORTS 3
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116676
+#EXTINF:-1 tvg-name="BEIN SPORTS 4" group-title="Spor",BEIN SPORTS 4
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116677
+#EXTINF:-1 tvg-name="BEIN SPORTS 5" group-title="Spor",BEIN SPORTS 5
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/353211
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX" group-title="Spor",BEIN SPORTS MAX
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/79
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 2" group-title="Spor",BEIN SPORTS MAX 2
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/77
 #EXTINF:-1 tvg-name="BEIN SPORTS HABER" group-title="Spor",BEIN SPORTS HABER
 http://176.65.153.66:6003/play/a00y/index.m3u8
 #EXTINF:-1 tvg-name="FB TV" group-title="Spor",FB TV
@@ -119,6 +135,8 @@ https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
 http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="LALEGÜL TV" group-title="Dini",LALEGÜL TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
+#EXTINF:-1 tvg-name="BEIN MOVIES PREMIERE" group-title="Sinema",BEIN MOVIES PREMIERE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/225
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne MOVIES ACTION.png" tvg-name="BEIN MOVIES TURK" group-title="Sinema",BEIN MOVIES TURK
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471677&extension=ts&play_token=wYvQ6VQYYA
 #EXTINF:-1 tvg-name="BEIN MOVIES STARS" group-title="Sinema",BEIN MOVIES STARS
@@ -145,12 +163,16 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197148&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197150&extension=ts&play_token=Qyg7xZtKPS
 #EXTINF:-1 tvg-name="DİZİ SMART MAX" group-title="Dizi",DİZİ SMART MAX
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471682&extension=ts&play_token=BtvB09wPcF
+#EXTINF:-1 tvg-name="BBC FIRST" group-title="Dizi",BBC FIRST
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/165462
 #EXTINF:-1 tvg-name="TRT BELGESEL" group-title="Belgesel",TRT BELGESEL
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197441&extension=ts&play_token=2YxNaeWuvv
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Discovery_Science_2017_Logo.png" tvg-name="DISCOVERY" group-title="Belgesel",DISCOVERY
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197435&extension=ts&play_token=mL6NJCd1ow
 #EXTINF:-1 tvg-name="DISCOVERY CHANNEL" group-title="Belgesel",DISCOVERY CHANNEL
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197427&extension=ts&play_token=rXjLa9bDy7
+#EXTINF:-1 tvg-name="INVESTIGATION DISCOVERY" group-title="Belgesel",INVESTIGATION DISCOVERY
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/261
 #EXTINF:-1 tvg-name="NAT GEO" group-title="Belgesel",NAT GEO
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197433&extension=ts&play_token=vIAFFKePWW
 #EXTINF:-1 tvg-name="NAT GEO WILD" group-title="Belgesel",NAT GEO WILD
@@ -175,23 +197,29 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197434&exte
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8?md5=yJ4adbAK5bE0F93vqFevgw&expires=1687122603
 #EXTINF:-1 tvg-name="YABAN TV" group-title="Belgesel",YABAN TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197439&extension=ts&play_token=TfLVZnUFoE
+#EXTINF:-1 tvg-name="HABITAT TV" group-title="Belgesel",HABITAT TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/78416
+#EXTINF:-1 tvg-name="TARİH TV" group-title="Belgesel",TARİH TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/140595
 #EXTINF:-1 tvg-name="ÇİFTÇİ TV" group-title="Belgesel",ÇİFTÇİ TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
 #EXTINF:-1 tvg-name="TRT ÇOCUK" group-title="Çocuk",TRT ÇOCUK
-https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+https://tv-trtcocuk.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 tvg-name="MİNİKA ÇOCUK" group-title="Çocuk",MİNİKA ÇOCUK
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8
 #EXTINF:-1 tvg-name="MİNİKA GO" group-title="Çocuk",MİNİKA GO
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
 #EXTINF:-1 tvg-name="CARTOON NETWORK" group-title="Çocuk",CARTOON NETWORK
 http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-name="CARTOONITO" group-title="Çocuk",CARTOONITO
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/15020
 #EXTINF:-1 tvg-name="BABY TV" group-title="Çocuk",BABY TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197418&extension=ts&play_token=pFntdTqMqE
 #EXTINF:-1 tvg-id="SpacetoonTurkey.tr@SD" tvg-name="SPACETOON" group-title="Çocuk",SPACETOON
 #EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-name="BLOOMBERGHT" group-title="Ekonomi",BLOOMBERGHT
-http://193.123.61.120:3000/kanal/bloomberght
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
 #EXTINF:-1 tvg-name="A PARA" group-title="Ekonomi",A PARA
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197272&extension=ts&play_token=YMedtQj0VQ
 #EXTINF:-1 tvg-id="Ekoturk.tr@SD" tvg-name="EKOTURK" group-title="Ekonomi",EKOTURK
@@ -42668,6 +42696,8 @@ https://load.prectv63.lol/hls/11/cdn60/64aaa9193fdd585e67c305a5f4bcee1c172085912
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/xmBqmJFt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/xmBqmJFt?download
+#EXTINF:-1 tvg-name="360 TV" group-title="Diğer",360 TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/16
 #EXTINF:-1 tvg-id="360.tr@SD" tvg-name="360 TV (720p) [Not 24/7]" group-title="Diğer",360 TV (720p) [Not 24/7]
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/118c7b2b8064df4ddf0e16afb6f9e6f1.jpg" tvg-name="365 Gün - 365 Days" group-title="Diğer",365 Gün - 365 Days
@@ -42682,6 +42712,8 @@ https://load.prectv63.lol/hls/10/cdn32/15e53bbd52e14b0a48da7ca4908fe92c171123237
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/10/cdn32/864f41aa4afc79a1e0d7a54674305eda171123240113.mp4/index.m3u8?token=uNNjmtYOeH7yoXKTY9oTSQ&tms=1777146751
+#EXTINF:-1 tvg-name="38 KENT TV" group-title="Diğer",38 KENT TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51092
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/297143b93db0015f82a84b4366c43549.jpg" tvg-name="39 Derecede Aşk" group-title="Diğer",39 Derecede Aşk
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -43194,6 +43226,8 @@ https://load.prectv63.lol/hls/12/cdn1280/5zU690zFivPEJMscseiKezRprBqNAkebT097FZL
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/8/cdn1611/qXLAnd1i9A42hhhbIIWKQNcHGjvHlQFis8yWrC9P.mp4/index.m3u8?token=IvUn2cxDP_GEUF0o4KWBZA&tms=1777146239
+#EXTINF:-1 tvg-name="A2 TV" group-title="Diğer",A2 TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/9
 #EXTINF:-1 tvg-id="A2TV.tr@SD" tvg-name="A2TV (1080p)" group-title="Diğer",A2TV (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/6c308b024d1f2656114901bbef0f5fcf.jpg" tvg-name="Aaahh Belinda" group-title="Diğer",Aaahh Belinda
@@ -44826,6 +44860,8 @@ https://pixeldrain.com/api/file/N3WY678p?download
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/3wFBWiGa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/3wFBWiGa?download
+#EXTINF:-1 tvg-name="Anadolu Dernek" group-title="Diğer",Anadolu Dernek
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/62999
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/453f17097899560d9b61d6ccfc8c2e1d.jpg" tvg-name="Anadolu Kartalları" group-title="Diğer",Anadolu Kartalları
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -45128,6 +45164,8 @@ https://load.prectv63.lol/hls/3/cdn6/movies/Anyay%C4%B1Beklerken.mp4/index.m3u8?
 https://pixeldrain.com/api/file/KrCb8b4Y?download
 #EXTINF:-1 tvg-logo="https://cdn.filmmodu.one/uploads/movie/poster/13624/thumb_vdlSv7mNhxt7gVJV6OI3RX9dVxz.jpg" tvg-name="Anyone But You" group-title="Diğer",Anyone But You
 https://imgsapi.pro/eDxX8ffYx3ZlptfF9KYmRiYelzhZXjcXGRlZmNkgmP0dPxcdwR0fQNNNN
+#EXTINF:-1 tvg-name="APARA" group-title="Diğer",APARA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50841
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/89a84a5624d77d54d7d5735c3ee8f002.jpg" tvg-name="Apartment 7A" group-title="Diğer",Apartment 7A
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -45540,6 +45578,8 @@ https://pixeldrain.com/api/file/PFqVDRpv?download
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/9/cdn501/530927eb07674a21f1bdbd3669586f88172751955611.mp4/index.m3u8?token=uNNjmtYOeH7yoXKTY9oTSQ&tms=1777146751
+#EXTINF:-1 tvg-name="ARTI" group-title="Diğer",ARTI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/123
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/7840ab1d1e947f1cd08cd0f4a43d8929.jpg" tvg-name="Article 15" group-title="Diğer",Article 15
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -46010,6 +46050,8 @@ https://s20.pixypost.art/mz/ITuyYxSmpTIlov5DLKOypaZhZwNkBP5PoUIlLKxhZGN4ZUNhESIO
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/11/cdn62/6c104007f33a025686c6aa49dce7d60e17305450186.mp4/index.m3u8?token=uNNjmtYOeH7yoXKTY9oTSQ&tms=1777146751
+#EXTINF:-1 tvg-name="ASPOR" group-title="Diğer",ASPOR
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/61
 #EXTINF:-1 tvg-logo="https://www.hdfilmizle.life/v/503585/poster/thumb/hag.jpg" tvg-name="Asrar Al Hag" group-title="Diğer",Asrar Al Hag
 https://vs22.photoflix.org/v/Hag.2025.720p.WEBRip/master.m3u8
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/e5121c3c1d7ce77217e40d871c1f7e8a.jpg" tvg-name="Asrın Elmas Soygunu" group-title="Diğer",Asrın Elmas Soygunu
@@ -46102,6 +46144,8 @@ https://load.prectv63.lol/hls/8/cdn1611/UUUBvC06MwzewCHLupcvz0AsTU5jJhs2A7frP6bZ
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/i9JLRCmw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/i9JLRCmw?download
+#EXTINF:-1 tvg-name="ASTV" group-title="Diğer",ASTV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51070
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/f95b202fa82b7a9b9c7d451e56737cb4.jpg" tvg-name="Atan Kazanır" group-title="Diğer",Atan Kazanır
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -47972,8 +48016,16 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471699&ext
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471700&extension=ts&play_token=i0YM1UnDab
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_gurme.png" tvg-name="BEIN GURME" group-title="Diğer",BEIN GURME
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197426&extension=ts&play_token=z6b3kUSeDy
+#EXTINF:-1 tvg-name="BeIN H&E" group-title="Diğer",BeIN H&E
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/337662
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ TiviOne PLATFORM/TiviOne MOVIES PREMIERE.png" tvg-name="BEIN MOVIES PREMIER 2" group-title="Diğer",BEIN MOVIES PREMIER 2
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471679&extension=ts&play_token=5Re2g5Y61Q
+#EXTINF:-1 tvg-name="beIN PLUS 1" group-title="Diğer",beIN PLUS 1
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/337958
+#EXTINF:-1 tvg-name="beIN PLUS 2" group-title="Diğer",beIN PLUS 2
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/337959
+#EXTINF:-1 tvg-name="Bein Xtra" group-title="Diğer",Bein Xtra
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/256065
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/2e538a6d1458504e2c60361811d2fec6.jpg" tvg-name="Being the Ricardos" group-title="Diğer",Being the Ricardos
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -48560,6 +48612,8 @@ https://watch.trplayer.com/watch/0VYD9EA6
 https://pixeldrain.com/api/file/G6DGfUFR?download
 #EXTINF:-1 tvg-id="BiKanal.tr@SD" tvg-name="Bi Kanal (1080p)" group-title="Diğer",Bi Kanal (1080p)
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 tvg-name="BI TV" group-title="Diğer",BI TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/314376
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/c253fa480a2891af9175b554f64f9329.jpg" tvg-name="Biaz: Kara İyenin Laneti" group-title="Diğer",Biaz: Kara İyenin Laneti
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -49474,6 +49528,8 @@ https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/2/cdn7/Filmler/BlowTheManDown.mp4/index.m3u8?token=hbQNvsTaeTj9NnK0YndSLQ&tms=1777146754
+#EXTINF:-1 tvg-name="BLT TURK" group-title="Diğer",BLT TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51072
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/8e1e7f791ff7958b2e9e749736f498aa.jpg" tvg-name="Blue Beetle" group-title="Diğer",Blue Beetle
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -49810,6 +49866,8 @@ https://load.prectv63.lol/hls/12/oldmovierepair/abccac9aae1d8ededd6e2b7c6bdf8dbd
 https://load.prectv63.lol/9/cdn333/115ccf58-1d2d-4270-bf32-5e52e41f1a68/115ccf58-1d2d-4270-bf32-5e52e41f1a68-master.m3u8?token=LqD4haRwVatQ6-PUd3Bx5Q&tms=1777146752
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/bozzo-in-the-woods-bozzo-in-the-woods-4377.jpg" tvg-name="Bozzo in the woods" group-title="Diğer",Bozzo in the woods
 https://watch.trplayer.com/watch/R7Y2D4W8
+#EXTINF:-1 tvg-name="BR TV" group-title="Diğer",BR TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51073
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2011/b/brain-games-poster-medium.webp" tvg-name="Brain Games (PixelDrain)" group-title="Diğer",Brain Games (PixelDrain)
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/s3WyT8Bx
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -50166,6 +50224,8 @@ https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/1/stream/dmNvZGVjIGxpYngyNjQgLXByZXNldCB1bHRyYWZhc3QgLXR1bmUgemVyb2/txt/M/Bursabulbulu20231/v.m3u8?token=6Pf2GmpIplEeS6bqWQomXg&tms=1777146753
+#EXTINF:-1 tvg-name="BURSA LINE TV" group-title="Diğer",BURSA LINE TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/264445
 #EXTINF:-1 tvg-id="BursaTV.tr@SD" tvg-name="Bursa TV (720p) [Not 24/7]" group-title="Diğer",Bursa TV (720p) [Not 24/7]
 https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/bury-me-when-im-dead-9632.jpg" tvg-name="Bury Me When I'm Dead" group-title="Diğer",Bury Me When I'm Dead
@@ -51120,6 +51180,8 @@ https://pixeldrain.com/api/file/AAV4TB1U?download
 https://s3.imagehub.pics/mi/D2S2qKZhHz9wnl4lZQR5Yz0kZQtjpP5PoUIFLKxd0zxnJ1uM2IbqJVhpTywpjs0xi3vr1
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-cavus-will-gardner-sgt-will-gardner-izle.jpg" tvg-name="Çavuş Will Gardner" group-title="Diğer",Çavuş Will Gardner
 https://s11.imagebin.pics/md/D2S2qKZhI2yfoP5ULKWxozIlYyAaqP5KnJkfYxqupzEhMKVhZwNkBF4kZQtjpP5SGxpd0zxnJ1uM2IvnJ4hpTywpjs0xi11vr1
+#EXTINF:-1 tvg-name="CAY TV" group-title="Diğer",CAY TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50959
 #EXTINF:-1 tvg-id="CayTV.tr@SD" tvg-name="Cay TV (1080i) [Geo-blocked]" group-title="Diğer",Cay TV (1080i) [Geo-blocked]
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/fac344dbd5ec82bd95a1f6bc3ff9472e.jpg" tvg-name="Çaykovski’nin Karısı" group-title="Diğer",Çaykovski’nin Karısı
@@ -52380,6 +52442,8 @@ https://s3.picturebox.cloud/mr/D29wqJfhG3y1oaHhZF5QnTyfMUZhHTkurF4kYwR5BQthZGN4Z
 https://pixeldrain.com/api/file/fEo8SrB3
 #EXTINF:-1 tvg-id="cocuk-oyunu-6-chucky-nin-laneti" tvg-logo="https://winter-violet-eb52.efendikral54.workers.dev/img/jetfilmizle.net/uploads/films/2013/c/cocuk-oyunu-6-chucky-nin-laneti-poster-medium.webp" tvg-name="Cocuk Oyunu 6 Chucky Nin Laneti" group-title="Diğer",Cocuk Oyunu 6 Chucky Nin Laneti
 https://pixeldrain.com/api/file/Q3q8hynK
+#EXTINF:-1 tvg-name="COCUK SMART" group-title="Diğer",COCUK SMART
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/38394
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/55b4d5b00aee9a9943d6489e700781a5.jpg" tvg-name="Çocuk ve Balıkçıl" group-title="Diğer",Çocuk ve Balıkçıl
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -52908,6 +52972,8 @@ https://load.prectv63.lol/hls/2/oldmovierepair/d01a86497148b959bf802b06c5584b253
 https://load.prectv63.lol/hls/12/oldmovierepair/f55c4760f7ab8f7ac233b330ed06ad58e6c5571c.mp4/index.m3u8?token=0BN5jFiG0YSJbKGAhWEchA&tms=1777146755
 #EXTINF:-1 tvg-logo="https://www.hdfilmizle.life/v/19624/poster/thumb/dragon-master-dragon-spell.jpg" tvg-name="Da mao xian wang zhi Xi yu xun long" group-title="Diğer",Da mao xian wang zhi Xi yu xun long
 https://vs6.photour.org/v/4o7ay6urewxy/master.m3u8
+#EXTINF:-1 tvg-name="DA Vinci" group-title="Diğer",DA Vinci
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/253
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/5796f807072ab0f9de6f6f482493737f.jpg" tvg-name="Da Vinci Şifresi" group-title="Diğer",Da Vinci Şifresi
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -53064,6 +53130,8 @@ https://pixeldrain.com/api/file/pXVccNEq?download
 https://pixeldrain.com/api/file/HUqedKTu?download
 #EXTINF:-1 tvg-logo="https://www.hdfilmizle.life/v/33835/poster/thumb/deliver-us-from-evil.jpg" tvg-name="Daman akeseo guhasoseo" group-title="Diğer",Daman akeseo guhasoseo
 https://vs8.photour.org/v/xe98jfep2rtu/master.m3u8
+#EXTINF:-1 tvg-name="DAMAR TV" group-title="Diğer",DAMAR TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/41839
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/damat-dovusu-thallumaala-68427.jpg" tvg-name="Damat Dövüşü" group-title="Diğer",Damat Dövüşü
 https://s2.pixypost.art/mm/HzShM2RhHzShM2RhIzScLzuuqzShM2RhZwNlZv5KEHVgERjhZGN4ZUNhISWGIHVd0zxpTy4rKOip3DhLKW0s0xi2vr1
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/3c93c35448a0aa3b488514aedf31a6d4.jpg" tvg-name="Damat Takımı" group-title="Diğer",Damat Takımı
@@ -53592,6 +53660,8 @@ https://pixeldrain.com/api/file/GEcBuMHe
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/3/oldmovierepair/007b70e8163e438fd01debd9a59077b9a0c8ad7c.mp4/index.m3u8?token=0BN5jFiG0YSJbKGAhWEchA&tms=1777146755
+#EXTINF:-1 tvg-name="DEHA TV" group-title="Diğer",DEHA TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51075
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/bd3103430543492204a0151538205db2.jpg" tvg-name="Dehşet Bey" group-title="Diğer",Dehşet Bey
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -53918,6 +53988,8 @@ https://load.prectv63.lol/1/stream/dmNvZGVjIGxpYngyNjQgLXByZXNldCB1bHRyYWZhc3QgL
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/S888xFdv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/S888xFdv?download
+#EXTINF:-1 tvg-name="DENIZPOSTASI TV" group-title="Diğer",DENIZPOSTASI TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51076
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-denizyildizi-starfish.jpg" tvg-name="Denizyıldızı" group-title="Diğer",Denizyıldızı
 https://vidmoxy.net/f/v1x6725dc23
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/b78f6d7b6b0b4fa46661ce6b1fe00a76.jpg" tvg-name="Deo killeoseu" group-title="Diğer",Deo killeoseu
@@ -54296,6 +54368,8 @@ https://load.prectv63.lol/hls/10/cdn32/7784c1de4c93dd35945cd707877100d6171217220
 https://load.prectv63.lol/hls/11/cdn60/36b719f66507f0d30f4ee4f5402a9b6a171821950514.mp4/index.m3u8?token=QPl7RK2muva-9kS-dlfwTA&tms=1777146246
 #EXTINF:-1 tvg-logo="https://jetfilmizle.net/uploads/films/2015/d/dilwale-poster-medium.webp" tvg-name="Dilwale" group-title="Diğer",Dilwale
 https://pixeldrain.com/api/file/6bekdkLe?download
+#EXTINF:-1 tvg-name="DIM TV" group-title="Diğer",DIM TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51077
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/d/dinamit-evi-poster-medium.webp" tvg-name="Dinamit Evi (PixelDrain)" group-title="Diğer",Dinamit Evi (PixelDrain)
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/bXryLzRg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -55034,6 +55108,8 @@ https://load.prectv63.lol/hls/9/cdn501/a3e6301def3a196e391191b8c5c269d9172615379
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/VjqJoE4K
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/VjqJoE4K?download
+#EXTINF:-1 tvg-name="DUCK TV" group-title="Diğer",DUCK TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/234451
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-dude.jpg" tvg-name="Dude" group-title="Diğer",Dude
 https://s11.seeshare.pics/mu/EUIxMF4lZQR4YwRjBQOjYyqSDv5RGP5RqJSfd0zxp2Iyp2uupzHhpTywpjs0xi11vr1
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/bf66c7e823a76797fc7776b18bfa4c71.jpg" tvg-name="Duell am Abgrund" group-title="Diğer",Duell am Abgrund
@@ -55544,6 +55620,8 @@ https://s10.pixtures.art/mb/EJMmqJ5fqF5OrJyhYwVjZwNhI0IPYHEZYwRjBQOjd0zxpTy4qUIl
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/8/cdn801/456933662dffb29daca14113be50ec3417355565956.mp4/index.m3u8?token=uNNjmtYOeH7yoXKTY9oTSQ&tms=1777146751
+#EXTINF:-1 tvg-name="EGE TV" group-title="Diğer",EGE TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50984
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/0df880c1bb1fd5d5560e357de1f80573.jpg" tvg-name="Ehrengard: The Art of Seduction" group-title="Diğer",Ehrengard: The Art of Seduction
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -55702,8 +55780,12 @@ https://pixeldrain.com/api/file/N1ripqRU?download
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/11/cdn1280/u1OZhRLBboxCH1Sw6kyQCUsJBYuGHKwdT0R5KBwc.mp4/index.m3u8?token=ce6F4JVkGSbzg2i4_-C8Yg&tms=1777146177
+#EXTINF:-1 tvg-name="EKO TURK" group-title="Diğer",EKO TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31415
 #EXTINF:-1 tvg-name="EKOL SPORT TV" group-title="Diğer",EKOL SPORT TV
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
+#EXTINF:-1 tvg-name="EKOL SPORTS" group-title="Diğer",EKOL SPORTS
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/314140
 #EXTINF:-1 tvg-id="ekonomi-tikirinda" tvg-logo="https://winter-violet-eb52.efendikral54.workers.dev/img/jetfilmizle.net/uploads/films/2016/e/ekonomi-tikirinda-poster-medium.webp" tvg-name="Ekonomi Tikirinda" group-title="Diğer",Ekonomi Tikirinda
 https://pixeldrain.com/api/file/q6wh7NK6
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/9e3bf85118ff3b3b5fb21c4ff5f64733.jpg" tvg-name="Eksiteu - EXIT" group-title="Diğer",Eksiteu - EXIT
@@ -56206,6 +56288,8 @@ https://load.prectv63.lol/hls/12/oldmovierepair/d7a9297a69db99a3c85dec9df0f76218
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/kavntF4R
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/kavntF4R?download
+#EXTINF:-1 tvg-name="ERT SAH TV" group-title="Diğer",ERT SAH TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51079
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/32625f04a5eed82e4a677d1907cd1611.jpg" tvg-name="Ertelenen Aşk" group-title="Diğer",Ertelenen Aşk
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -56860,6 +56944,8 @@ https://load.prectv63.lol/hls/11/cdn60/36fdcf2980d11adf448a4b79cad5d099171978485
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/NMmD6N5B
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/NMmD6N5B?download
+#EXTINF:-1 tvg-name="FBTV" group-title="Diğer",FBTV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/57
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/f06a224b9bd0861b36ef71b64d490f3b.jpg" tvg-name="Fear" group-title="Diğer",Fear
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -57062,6 +57148,8 @@ https://load.prectv63.lol/7/cdn871/m/Filip/v.m3u8?token=LqD4haRwVatQ6-PUd3Bx5Q&t
 https://vidmoxy.net/f/v1xc88e7d3a
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-filleri-avlamak-hunting-elephants.jpg" tvg-name="Filleri Avlamak" group-title="Diğer",Filleri Avlamak
 https://vidmoxy.net/pt/v1xb17e277f
+#EXTINF:-1 tvg-name="Filmbox" group-title="Diğer",Filmbox
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/66460
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/f52abac36b72a716fb1e407750e64d3c.jpg" tvg-name="Filme Gel" group-title="Diğer",Filme Gel
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -57254,6 +57342,8 @@ https://load.prectv63.lol/hls/7/cdn21/sLGLMrHuw43PBr28Z9gMUVC0TOkKeh17l3zhwNtN.m
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/7/cdn812/m/flaminhot/v.m3u8?token=LqD4haRwVatQ6-PUd3Bx5Q&tms=1777146752
+#EXTINF:-1 tvg-name="FLASH TV" group-title="Diğer",FLASH TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/99597
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/47523fb645212284101e19d2e1fcc970.jpg" tvg-name="Flashback" group-title="Diğer",Flashback
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -57354,6 +57444,8 @@ https://pixeldrain.com/api/file/Brg4LrUy?download
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/H15SpB8k
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/H15SpB8k?download
+#EXTINF:-1 tvg-name="FORTUNA TV" group-title="Diğer",FORTUNA TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222391
 #EXTINF:-1 tvg-id="FortunaTV.tr@HD" tvg-name="Fortuna TV (1080p)" group-title="Diğer",Fortuna TV (1080p)
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="FortunaTV.tr@SD" tvg-name="Fortuna TV (720p)" group-title="Diğer",Fortuna TV (720p)
@@ -57524,6 +57616,8 @@ https://load.prectv63.lol/hls/5/oldmovierepair/5fc76ea2ade4e22f00173c85488302dab
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/12/oldmovierepair/fc0e578d5d360496c0ae13c42d42571d3f3cf154.mp4/index.m3u8?token=0BN5jFiG0YSJbKGAhWEchA&tms=1777146755
+#EXTINF:-1 tvg-name="FRT TV" group-title="Diğer",FRT TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51080
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/923f1439b3a22604a0762b1f54362fac.jpg" tvg-name="Fuego Negro" group-title="Diğer",Fuego Negro
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -57808,6 +57902,8 @@ https://load.prectv63.lol/hls/6/cdn3/filmler/Dublaj/gazap.mp4/index.m3u8?token=h
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/bJDKzdnB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/bJDKzdnB?download
+#EXTINF:-1 tvg-name="GAZIANTEP OLAY TV" group-title="Diğer",GAZIANTEP OLAY TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222382
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/3281cc75ba94eaad3f4ce72ca9787c10.jpg" tvg-name="Geal - İrlandalı Kurye" group-title="Diğer",Geal - İrlandalı Kurye
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -59116,6 +59212,8 @@ https://pixeldrain.com/api/file/T5C1R6ZD?download
 https://load.prectv63.lol/hls/11/cdn65/kme3bZJgvenHkPzOZSjrRSKUobZDxunwLXCg9uHk.mp4/index.m3u8?token=N_8jpga-WE5LMIUTplws-g&tms=1777146331
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/26tp6TST/desktop-Picsart-Background-Remover.png" tvg-name="GRT" group-title="Diğer",GRT
 https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8
+#EXTINF:-1 tvg-name="GRT TV" group-title="Diğer",GRT TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51082
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/c821333d4b98f177666b394909bf08f1.jpg" tvg-name="GTMAX" group-title="Diğer",GTMAX
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -59322,6 +59420,8 @@ https://vidmoxy.net/f/v1x011faaf5
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/3/oldmovierepair/93259528eca79ad94e7170a7888062ffdb769834.mp4/index.m3u8?token=0BN5jFiG0YSJbKGAhWEchA&tms=1777146755
+#EXTINF:-1 tvg-name="GUNEY TV" group-title="Diğer",GUNEY TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222393
 #EXTINF:-1 tvg-id="GuneydoguTV.tr@SD" tvg-name="Guneydogu TV (720p)" group-title="Diğer",Guneydogu TV (720p)
 https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-guneye-dogru-southbound.jpg" tvg-name="Güneye Doğru" group-title="Diğer",Güneye Doğru
@@ -59358,6 +59458,8 @@ https://load.prectv63.lol/hls/1/cdn788/meAf6aJRljiV8OJT3dExxHAWY8mUxoPpvfazAU2V.
 https://pixeldrain.com/api/file/HXEg7WBt
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/guo-jia-jia-8352.jpg" tvg-name="Guo Jia Jia" group-title="Diğer",Guo Jia Jia
 https://watch.trplayer.com/watch/1AIKCP8H
+#EXTINF:-1 tvg-name="GURBET24 TV" group-title="Diğer",GURBET24 TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222392
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/gurultu-ailesi-casuslar-is-basinda-no-time-to-spy-a-loud-house-movie-59035.jpg" tvg-name="Gürültü Ailesi: Casuslar İş Başında" group-title="Diğer",Gürültü Ailesi: Casuslar İş Başında
 https://s4.picturebox.cloud/mw/Gz8hITygMF5Hol5GpUxhDF5Zo3IxYxuiqKAyYx1iqzyyYwVjZwDhZGN4ZUNhI0IPHzyjd0zxpTywqUIlMJWirP5woT91MNs0xi4vr1
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-ask-gurur-ve-okseotu-pride-prejudice-and-mistletoe-izle.jpg" tvg-name="Gurur ve Ökseotu" group-title="Diğer",Gurur ve Ökseotu
@@ -60724,6 +60826,24 @@ https://load.prectv63.lol/hls/11/cdn60/4119ef265709111c924a002039c9440c171779016
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/11/cdn1280/eEYjxuFrn4N14zmBb8R6oI9dPOhcAfIqQGULNXBM.mp4/index.m3u8?token=CE76Vs1BJdNczQ12bg3Ykw&tms=1788033175
+#EXTINF:-1 tvg-name="HIT MUZIK 90s" group-title="Diğer",HIT MUZIK 90s
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222521
+#EXTINF:-1 tvg-name="HIT MUZIK HALK" group-title="Diğer",HIT MUZIK HALK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222519
+#EXTINF:-1 tvg-name="HIT MUZIK JAZZ" group-title="Diğer",HIT MUZIK JAZZ
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222518
+#EXTINF:-1 tvg-name="HIT MUZIK KLASIK" group-title="Diğer",HIT MUZIK KLASIK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222517
+#EXTINF:-1 tvg-name="HIT MUZIK OZGUN" group-title="Diğer",HIT MUZIK OZGUN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222516
+#EXTINF:-1 tvg-name="HIT MUZIK POP" group-title="Diğer",HIT MUZIK POP
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222520
+#EXTINF:-1 tvg-name="HIT MUZIK RAP" group-title="Diğer",HIT MUZIK RAP
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222515
+#EXTINF:-1 tvg-name="HIT MUZIK ROCK" group-title="Diğer",HIT MUZIK ROCK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222514
+#EXTINF:-1 tvg-name="HIT MUZIK SANAT" group-title="Diğer",HIT MUZIK SANAT
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222513
 #EXTINF:-1 tvg-id="hitler-i-ve-sonra-koca-ayak-i-olduren-adam" tvg-logo="https://winter-violet-eb52.efendikral54.workers.dev/img/jetfilmizle.net/uploads/films/2018/h/hitler-i-ve-sonra-koca-ayak-i-olduren-adam-poster-medium.webp" tvg-name="Hitler İ Ve Sonra Koca Ayak İ Olduren Adam" group-title="Diğer",Hitler İ Ve Sonra Koca Ayak İ Olduren Adam
 https://pixeldrain.com/api/file/nfemuoMr
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/5999a802efd9a7ab9de1eceeb6c28bb9.jpg" tvg-name="Hitman" group-title="Diğer",Hitman
@@ -61442,6 +61562,8 @@ https://load.prectv63.lol/7/cdn812/m/whitneyhouston/v.m3u8?token=LqD4haRwVatQ6-P
 https://pixeldrain.com/api/file/4pmQB8mE?download
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/i-was-a-child-bride-the-courtney-stodden-story-8801.jpg" tvg-name="I Was a Child Bride: The Courtney Stodden Story" group-title="Diğer",I Was a Child Bride: The Courtney Stodden Story
 https://watch.trplayer.com/watch/NS1R8PU0
+#EXTINF:-1 tvg-name="IBB TV" group-title="Diğer",IBB TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222390
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/i/ibelin-in-olaganustu-hayati-poster-medium.webp" tvg-name="Ibelin'in Olağanüstü Hayatı (PixelDrain)" group-title="Diğer",Ibelin'in Olağanüstü Hayatı (PixelDrain)
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/UFn65MQR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -61798,6 +61920,8 @@ https://s15.imglink.pro/m6/Ezylp3DhHzIzo3WgMJDhZwNkAl5PoUIlLKxhZGN4ZUNhESIOGNd0z
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/2/cdn7/Filmler/wasabisys/when-we-first-met.mp4/index.m3u8?token=hbQNvsTaeTj9NnK0YndSLQ&tms=1777146754
+#EXTINF:-1 tvg-name="ILKE TV" group-title="Diğer",ILKE TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51083
 #EXTINF:-1 tvg-id="IlkeTV.tr@HD" tvg-name="Ilke TV (1080p)" group-title="Diğer",Ilke TV (1080p)
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 #EXTINF:-1 tvg-logo="https://www.hdfilmizle.life/v/24945/poster/thumb/unutulan-kabile.jpg" tvg-name="ilkel Korkular" group-title="Diğer",ilkel Korkular
@@ -63916,6 +64040,8 @@ http://stream.taksimbilisim.com:1935/kanal3/bant1/playlist.m3u8
 https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="Kanal32.tr@SD" tvg-name="Kanal 32 (720p) [Not 24/7]" group-title="Diğer",Kanal 32 (720p) [Not 24/7]
 https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="KANAL 33" group-title="Diğer",KANAL 33
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222376
 #EXTINF:-1 tvg-id="Kanal33.tr@SD" tvg-name="Kanal 33 (720p) [Not 24/7]" group-title="Diğer",Kanal 33 (720p) [Not 24/7]
 https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal34.tr@SD" tvg-name="Kanal 34 (720p) [Not 24/7]" group-title="Diğer",Kanal 34 (720p) [Not 24/7]
@@ -63930,6 +64056,8 @@ https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/chunks.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 #EXTINF:-1 tvg-name="KANAL ADA" group-title="Diğer",KANAL ADA
 http://145.239.58.133:28008/kanalada/kanalada/sec-f5-v1-a1.m3u8?app=supersatforum
+#EXTINF:-1 tvg-name="KANAL ANTALYA" group-title="Diğer",KANAL ANTALYA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222388
 #EXTINF:-1 tvg-name="KANAL AVRUPA" group-title="Diğer",KANAL AVRUPA
 https://api-tv27.yayin.com.tr/kanalavrupa/index.m3u8
 #EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/logo_82.png?v=3" tvg-name="KANAL FIRAT" group-title="Diğer",KANAL FIRAT
@@ -63950,6 +64078,8 @@ https://edge1.taksimbilisim.com/kanalurfa/bant1/chunks.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/chunks.m3u8
 #EXTINF:-1 tvg-id="KanalV.tr@SD" tvg-name="Kanal V (720p) [Not 24/7]" group-title="Diğer",Kanal V (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
+#EXTINF:-1 tvg-name="KANAL Z" group-title="Diğer",KANAL Z
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51089
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/k/kanatlarini-ac-poster-medium.webp" tvg-name="Kanatlarını Aç (PixelDrain)" group-title="Diğer",Kanatlarını Aç (PixelDrain)
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/Y8hmPpkt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -65086,6 +65216,8 @@ https://pixeldrain.com/api/file/VpPqGB6J?download
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/chunks.m3u8
 #EXTINF:-1 tvg-id="KayTV.tr@SD" tvg-name="Kay TV (576p) [Geo-blocked]" group-title="Diğer",Kay TV (576p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
+#EXTINF:-1 tvg-name="KAY TV KAYSERI" group-title="Diğer",KAY TV KAYSERI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222395
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1996/k/kaya-poster-medium.webp" tvg-name="Kaya (PixelDrain)" group-title="Diğer",Kaya (PixelDrain)
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/k49JcH21
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -66878,6 +67010,8 @@ https://load.prectv63.lol/hls/9/cdn501/ffc91694dd6f339212e2910373e5141d172459652
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/cUtCEmkt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/cUtCEmkt?download
+#EXTINF:-1 tvg-name="KOZA TV" group-title="Diğer",KOZA TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/594734
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/cosmic-sin-52192.jpg" tvg-name="Kozmik İstila" group-title="Diğer",Kozmik İstila
 https://s16.seeshare.pics/mo/D29moJywYyAcov4lZQVkYyIVEP5PoUIlLKxhZGN4ZUNhESIOGNd0zxp2Iyp2uupzHhpTywpjs0xi16vr1
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2014/k/kraftidioten-poster-medium.webp" tvg-name="Kraftidioten (PixelDrain)" group-title="Diğer",Kraftidioten (PixelDrain)
@@ -67002,6 +67136,8 @@ https://load.prectv63.lol/9/cdn333/c562496e-1888-4998-b7f9-cb500794125a/c562496e
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/ot4BDMdZ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/ot4BDMdZ?download
+#EXTINF:-1 tvg-name="KRALPOP" group-title="Diğer",KRALPOP
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/15012
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/66d5a7b8c578437cc3b2e35807b1b8d0.jpg" tvg-name="Kranston Akademi: Canavar Bölgesi" group-title="Diğer",Kranston Akademi: Canavar Bölgesi
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -67928,6 +68064,8 @@ https://pixeldrain.com/api/file/fKaf8sJx?download
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/6ju23VXC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/6ju23VXC?download
+#EXTINF:-1 tvg-name="Lalegul" group-title="Diğer",Lalegul
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/54675
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/lamborghini-efsanenin-ardindaki-adam-the-man-behind-the-legend-24483.jpg" tvg-name="Lamborghini: Efsanenin Ardındaki Adam" group-title="Diğer",Lamborghini: Efsanenin Ardındaki Adam
 https://s19.imagebin.pics/mx/GTSgLz9lM2ucozxhITuyYx1uov5PMJucozDhqTuyYxkyM2IhMP4lZQVlYxWfqKWurF4kZQtjpP5RIHRd0zxnJ1uM2IvnJ4hpTywpjs0xi19vr1
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/cc55f2d558c2eb68a5b5ffcd66b6ba94.jpg" tvg-name="Lamborghini: Efsanenin Arkasındaki Adam" group-title="Diğer",Lamborghini: Efsanenin Arkasındaki Adam
@@ -69904,6 +70042,8 @@ https://load.prectv63.lol/hls/8/cdn444/YyAVfNlcvvkUYWJG3tLFJQ2qHMTpaN7XlcRNDBjL.
 https://load.prectv63.lol/hls/11/cdn1280/s66hFtZMweQAimZJNjXVerl4a6fWD2L5f8mVIeuS.mp4/index.m3u8?token=29Lqz-J9mGC-i7NcBJVh9Q&tms=1788033753
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/mermaids-curse-2-return-of-the-witch-8666.jpg" tvg-name="Mermaid's Curse 2: Return of the Witch" group-title="Diğer",Mermaid's Curse 2: Return of the Witch
 https://watch.trplayer.com/watch/4XCH37O2
+#EXTINF:-1 tvg-name="MERSIN ICEL TV" group-title="Diğer",MERSIN ICEL TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222383
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/00eb6e0bb8e5cba4423c09643dae604f.jpg" tvg-name="Merv" group-title="Diğer",Merv
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -70160,6 +70300,88 @@ https://load.prectv63.lol/hls/1/cdn783/m/1/MindcageTR.mp4/index.m3u8?token=LqD4h
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
 https://load.prectv63.lol/hls/4/cdn1/cdn/movies/trdublaj/olummadeni.mp4/index.m3u8?token=0BN5jFiG0YSJbKGAhWEchA&tms=1777146755
+#EXTINF:-1 tvg-name="MINIBOX ASLAN" group-title="Diğer",MINIBOX ASLAN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249397
+#EXTINF:-1 tvg-name="MINIBOX BARBIE" group-title="Diğer",MINIBOX BARBIE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/60115
+#EXTINF:-1 tvg-name="MINIBOX BIZ IKIMIZ" group-title="Diğer",MINIBOX BIZ IKIMIZ
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249396
+#EXTINF:-1 tvg-name="MINIBOX BOOBA" group-title="Diğer",MINIBOX BOOBA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/360290
+#EXTINF:-1 tvg-name="MINIBOX BULMACA KULESI" group-title="Diğer",MINIBOX BULMACA KULESI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249395
+#EXTINF:-1 tvg-name="MINIBOX CANIM KARDESIM" group-title="Diğer",MINIBOX CANIM KARDESIM
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10436
+#EXTINF:-1 tvg-name="MINIBOX CILLE" group-title="Diğer",MINIBOX CILLE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249394
+#EXTINF:-1 tvg-name="MINIBOX DORU" group-title="Diğer",MINIBOX DORU
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249393
+#EXTINF:-1 tvg-name="MINIBOX EGE ILE GAGA" group-title="Diğer",MINIBOX EGE ILE GAGA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249392
+#EXTINF:-1 tvg-name="MINIBOX ELIF VE ARKADASLARI" group-title="Diğer",MINIBOX ELIF VE ARKADASLARI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249390
+#EXTINF:-1 tvg-name="MINIBOX ELIFIN DUSLERI" group-title="Diğer",MINIBOX ELIFIN DUSLERI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249391
+#EXTINF:-1 tvg-name="MINIBOX EMIRAY" group-title="Diğer",MINIBOX EMIRAY
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249389
+#EXTINF:-1 tvg-name="MINIBOX GRIZY VE LEMINGLER" group-title="Diğer",MINIBOX GRIZY VE LEMINGLER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/60116
+#EXTINF:-1 tvg-name="MINIBOX IBI" group-title="Diğer",MINIBOX IBI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249387
+#EXTINF:-1 tvg-name="MINIBOX KAPTAN PENGU" group-title="Diğer",MINIBOX KAPTAN PENGU
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249386
+#EXTINF:-1 tvg-name="MINIBOX KARE" group-title="Diğer",MINIBOX KARE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249385
+#EXTINF:-1 tvg-name="MINIBOX KELOGLAN" group-title="Diğer",MINIBOX KELOGLAN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10435
+#EXTINF:-1 tvg-name="MINIBOX KONUSAN TOM" group-title="Diğer",MINIBOX KONUSAN TOM
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/60117
+#EXTINF:-1 tvg-name="MINIBOX KOSTEBEKGILLER" group-title="Diğer",MINIBOX KOSTEBEKGILLER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249384
+#EXTINF:-1 tvg-name="MINIBOX KRAL SAKIR" group-title="Diğer",MINIBOX KRAL SAKIR
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10437
+#EXTINF:-1 tvg-name="MINIBOX KUCUK HAZERFAN" group-title="Diğer",MINIBOX KUCUK HAZERFAN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249388
+#EXTINF:-1 tvg-name="MINIBOX KUKULI" group-title="Diğer",MINIBOX KUKULI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10438
+#EXTINF:-1 tvg-name="MINIBOX KUZUCUK" group-title="Diğer",MINIBOX KUZUCUK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10439
+#EXTINF:-1 tvg-name="MINIBOX LEYLEK KARDES" group-title="Diğer",MINIBOX LEYLEK KARDES
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249383
+#EXTINF:-1 tvg-name="MINIBOX LIMON ILE ZEYTIN" group-title="Diğer",MINIBOX LIMON ILE ZEYTIN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10440
+#EXTINF:-1 tvg-name="MINIBOX MASHA ILE KOCA AYI" group-title="Diğer",MINIBOX MASHA ILE KOCA AYI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10441
+#EXTINF:-1 tvg-name="MINIBOX MAYSA VE BULUT" group-title="Diğer",MINIBOX MAYSA VE BULUT
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249382
+#EXTINF:-1 tvg-name="MINIBOX MUTLU OYUNCAKLAR" group-title="Diğer",MINIBOX MUTLU OYUNCAKLAR
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249381
+#EXTINF:-1 tvg-name="MINIBOX NASREDDIN HOCA" group-title="Diğer",MINIBOX NASREDDIN HOCA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249380
+#EXTINF:-1 tvg-name="MINIBOX NILOYA" group-title="Diğer",MINIBOX NILOYA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10442
+#EXTINF:-1 tvg-name="MINIBOX PEMBE PANTER" group-title="Diğer",MINIBOX PEMBE PANTER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/49046
+#EXTINF:-1 tvg-name="MINIBOX PEPE" group-title="Diğer",MINIBOX PEPE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10443
+#EXTINF:-1 tvg-name="MINIBOX PIJAMASKELILER" group-title="Diğer",MINIBOX PIJAMASKELILER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/20026
+#EXTINF:-1 tvg-name="MINIBOX PIRIL" group-title="Diğer",MINIBOX PIRIL
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249379
+#EXTINF:-1 tvg-name="MINIBOX RAFADAN TAYFA" group-title="Diğer",MINIBOX RAFADAN TAYFA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10444
+#EXTINF:-1 tvg-name="MINIBOX REDKIT" group-title="Diğer",MINIBOX REDKIT
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/63262
+#EXTINF:-1 tvg-name="MINIBOX SEVIMLI DOSTLAR" group-title="Diğer",MINIBOX SEVIMLI DOSTLAR
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10445
+#EXTINF:-1 tvg-name="MINIBOX SIRINLER" group-title="Diğer",MINIBOX SIRINLER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/60729
+#EXTINF:-1 tvg-name="MINIBOX TAVSAN MOMO" group-title="Diğer",MINIBOX TAVSAN MOMO
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249378
+#EXTINF:-1 tvg-name="MINIBOX TOM AND JERRY" group-title="Diğer",MINIBOX TOM AND JERRY
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/54875
+#EXTINF:-1 tvg-name="MINIBOX YADE" group-title="Diğer",MINIBOX YADE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249377
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1997/m/minik-kahramanlar-poster-medium.webp" tvg-name="Minik kahramanlar (PixelDrain)" group-title="Diğer",Minik kahramanlar (PixelDrain)
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/NGUu5Cqo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -71548,6 +71770,8 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197419&exte
 https://load.prectv63.lol/hls/8/cdn444/rVsmLKXFg8bk2L12BxFscuOZXwya31P28MqeCJWj.mp4/index.m3u8?token=K-BcONDeUnnAbRxufD0Uzw&tms=1777146750
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/nickelodeon.png" tvg-name="NICKELODEON" group-title="Diğer",NICKELODEON
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197412&extension=ts&play_token=d2rZJutNho
+#EXTINF:-1 tvg-name="NICKTOONS" group-title="Diğer",NICKTOONS
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/234450
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-night-5.jpg" tvg-name="Night" group-title="Diğer",Night
 https://vidmoxy.net/f/v1x4cb25a66
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/844d10768cd68e937465cfcc3d0ffd64.jpg" tvg-name="Night at the Museum: Kahmunrah Rises Again" group-title="Diğer",Night at the Museum: Kahmunrah Rises Again
@@ -71952,6 +72176,8 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18f9c54e6.smil/chunklist_b400000.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MH5QV7mh/raptv-removebg-preview.png" tvg-name="NR1 RAP" group-title="Diğer",NR1 RAP
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8
+#EXTINF:-1 tvg-name="NTV HABER" group-title="Diğer",NTV HABER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/151
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/8cd8b81f7d633b96ffc7490ccd7bcd53.jpg" tvg-name="Nuh: Büyük Tufan" group-title="Diğer",Nuh: Büyük Tufan
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -72252,6 +72478,8 @@ https://load.prectv63.lol/hls/2/oldmovierepair/74c90f076c9f10a1caf0c068e1332101a
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/chunks.m3u8
 #EXTINF:-1 tvg-id="OlayTurkTV.tr@SD" tvg-name="Olay Türk TV Kayseri (720p) [Geo-blocked]" group-title="Diğer",Olay Türk TV Kayseri (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
+#EXTINF:-1 tvg-name="OLAY TV" group-title="Diğer",OLAY TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51081
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-old-37-film-izle.jpg" tvg-name="Old 37" group-title="Diğer",Old 37
 https://s8.imglink.info/mh/G2kxYwZ3YwVjZGHhZGN4ZUNhI0IPHzyjYxIBEjd0zxnJ1aoTyhnl5cozMis0xi8vr1
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/966e952fa9288a23510cf6a866d51244.jpg" tvg-name="Old Guy" group-title="Diğer",Old Guy
@@ -75480,6 +75708,8 @@ https://watch.trplayer.com/watch/F1G6CIWL
 https://watch.trplayer.com/watch/S8NBRQHE
 #EXTINF:-1 tvg-id="54022" tvg-logo="https://winter-violet-eb52.efendikral54.workers.dev/img/jetfilmizle.net/uploads/films/2017/h/hayatin-icinde-poster-medium.webp" tvg-name="Reha Muhtar'la Hayatın İçinden" group-title="Diğer",Reha Muhtar'la Hayatın İçinden
 https://pixeldrain.com/api/file/okvDZ14y
+#EXTINF:-1 tvg-name="REHBER" group-title="Diğer",REHBER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/103451
 #EXTINF:-1 tvg-logo="https://res.cloudinary.com/rehbertv/image/upload/v1709735756/rehber_Logo_Yeni_20e8e49a20.png" tvg-name="REHBER TV" group-title="Diğer",REHBER TV
 https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2020/r/rehin-poster-medium.webp" tvg-name="Rehin (PixelDrain)" group-title="Diğer",Rehin (PixelDrain)
@@ -76754,6 +76984,8 @@ https://s19.imagebin.pics/mg/H29wnJSfYyA1nJAcMTHhZwNkAF5VESEJYwRjBQOjYyEFESIPd0z
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/SKxcAYmn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/SKxcAYmn?download
+#EXTINF:-1 tvg-name="SANCAK TV" group-title="Diğer",SANCAK TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/63251
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/18c7b1f24c0de809aca7b4397e24d8d8.jpg" tvg-name="Sanctuary" group-title="Diğer",Sanctuary
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -76960,6 +77192,8 @@ https://pixeldrain.com/api/file/9VM5jrtG?download
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/6Tz7y4Sg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/6Tz7y4Sg?download
+#EXTINF:-1 tvg-name="SAT 7 TURK" group-title="Diğer",SAT 7 TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51097
 #EXTINF:-1 tvg-logo="https://www.sat7turk.com/images/site/stu-logo.png" tvg-name="SAT7 TÜRK" group-title="Diğer",SAT7 TÜRK
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/chunks.m3u8
 #EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-name="Sat7 Türk (1080p)" group-title="Diğer",Sat7 Türk (1080p)
@@ -78288,6 +78522,8 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196664&extension=ts&play_token=qoGE4lge5n
 #EXTINF:-1 tvg-id="ShowTurk.tr@SD" tvg-name="Show Turk (1080p)" group-title="Diğer",Show Turk (1080p)
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+#EXTINF:-1 tvg-name="SHOWMAX" group-title="Diğer",SHOWMAX
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31363
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/8d7cc8628a1a931e2faeb75d40d20d05.jpg" tvg-name="Shrapnel" group-title="Diğer",Shrapnel
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -78412,6 +78648,8 @@ https://pixeldrain.com/api/file/LLHEgNqM?download
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/RLHfPpP6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/RLHfPpP6?download
+#EXTINF:-1 tvg-name="SIFIR TV" group-title="Diğer",SIFIR TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/316094
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/zeros-and-ones-29786.jpg" tvg-name="Sıfırlar ve Birler" group-title="Diğer",Sıfırlar ve Birler
 https://s18.photogrids.site/mv/JzIlo3ZhLJ5xYx9hMKZhZwNlZF5PoUIlLKxhZGN4ZUNhESIOGNd0zxpTuiqT9apzyxpl5mnKEys0xi18vr1
 #EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1998/s/sifre-merkur-poster-medium.webp" tvg-name="Şifre Merkür (PixelDrain)" group-title="Diğer",Şifre Merkür (PixelDrain)
@@ -85284,6 +85522,8 @@ https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197367&extension=ts&play_token=AUiSYh92
 #EXTINF:-1 tvg-id="TRTGenc.tr@SD" tvg-name="TRT Genc (1440p) [Geo-blocked]" group-title="Diğer",TRT Genc (1440p) [Geo-blocked]
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT GENCTV" group-title="Diğer",TRT GENCTV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/346536
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/-Rox1.webp" tvg-name="TRT1" group-title="Diğer",TRT1
 https://trt.daioncdn.net/trt-1/master_1440p.m3u8?&sid=8aa3uppo48h8&app=ed3904e8-737b-4a5e-856a-1b0d7a0a94e2&ce=2
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/fcf4167ff3b83898dd1167e887658ce6.jpg" tvg-name="True Mothers" group-title="Diğer",True Mothers
@@ -85506,8 +85746,12 @@ https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/FINLAND/150px-TV5_Finland_logo_2019.png" tvg-name="TV 5" group-title="Diğer",TV 5
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197160&extension=ts&play_token=dg0fqY7VUH
+#EXTINF:-1 tvg-name="TV 52" group-title="Diğer",TV 52
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222397
 #EXTINF:-1 tvg-id="TV52.tr@SD" tvg-name="TV 52 (720p) [Not 24/7]" group-title="Diğer",TV 52 (720p) [Not 24/7]
 https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="TV 6" group-title="Diğer",TV 6
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222385
 #EXTINF:-1 tvg-logo="https://tvden.com.tr/media/denge/TUolmqfbupYWUDOymOenfreAjISJQPJZMLIXrvbXsupHCh.png" tvg-name="TV DEN" group-title="Diğer",TV DEN
 https://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 tvg-id="TVDen.tr@SD" tvg-name="TV Den (576p) [Not 24/7]" group-title="Diğer",TV Den (576p) [Not 24/7]
@@ -85528,6 +85772,8 @@ https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=210462&extension=ts&play_token=KSZIvDyc2v
 #EXTINF:-1 tvg-logo="https://www.tv52.com.tr/data/genel/logo.png" tvg-name="TV52" group-title="Diğer",TV52
 https://edge1.taksimbilisim.com/tv52/bant1/chunks.m3u8
+#EXTINF:-1 tvg-name="TVNET" group-title="Diğer",TVNET
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/54676
 #EXTINF:-1 tvg-id="TVNET.tr@SD" tvg-name="TVNET (1080p)" group-title="Diğer",TVNET (1080p)
 https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/84ef0752c509928c1c7076d43be81231.jpg" tvg-name="Twisted" group-title="Diğer",Twisted
@@ -85940,6 +86186,20 @@ https://load.prectv63.lol/hls/4/cdn1/Filmler/Dublaj/2023/1/Unhuman.mp4/index.m3u
 https://load.prectv63.lol/1/stream/dmNvZGVjIGxpYngyNjQgLXByZXNldCB1bHRyYWZhc3QgLXR1bmUgemVyb2/txt/M/Unhuman/v.m3u8?token=6Pf2GmpIplEeS6bqWQomXg&tms=1777146753
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/universal-5919.jpg" tvg-name="Universal" group-title="Diğer",Universal
 https://watch.trplayer.com/watch/OETPZHUF
+#EXTINF:-1 tvg-name="UNIVERSAL BELGESEL" group-title="Diğer",UNIVERSAL BELGESEL
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/97172
+#EXTINF:-1 tvg-name="UNIVERSAL COCUK" group-title="Diğer",UNIVERSAL COCUK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222340
+#EXTINF:-1 tvg-name="UNIVERSAL DISNEY" group-title="Diğer",UNIVERSAL DISNEY
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/64153
+#EXTINF:-1 tvg-name="Universal Muslum Gurses" group-title="Diğer",Universal Muslum Gurses
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/225751
+#EXTINF:-1 tvg-name="Universal Roman TV" group-title="Diğer",Universal Roman TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/23976
+#EXTINF:-1 tvg-name="Universal Sezen Aksu" group-title="Diğer",Universal Sezen Aksu
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/102753
+#EXTINF:-1 tvg-name="UNIVERSAL TURK POP MÜZİK" group-title="Diğer",UNIVERSAL TURK POP MÜZİK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/19986
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/fullhd-universite-sakalari-collage-pranks-izle.jpg" tvg-name="Üniversite Şakaları" group-title="Diğer",Üniversite Şakaları
 https://vidmoxy.net/f/v1x10314ebf
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/3bee3b97feeb0d93283fc91143492a42.jpg" tvg-name="Unknown: Cave of Bones" group-title="Diğer",Unknown: Cave of Bones
@@ -86494,6 +86754,8 @@ https://load.prectv63.lol/hls/2/cdn5/cdn/movies/yeni/VanHelsing.mp4/index.m3u8?t
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/vantv.m3u8
 #EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_294.png?v=4" tvg-name="VAN65 TV" group-title="Diğer",VAN65 TV
 https://live.artidijitalmedya.com/artidijital_van65/van65/chunks.m3u8
+#EXTINF:-1 tvg-name="VANGOLU TV" group-title="Diğer",VANGOLU TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222387
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/d418c33d9d8c297abe973ba50883068f.jpg" tvg-name="Vanguard" group-title="Diğer",Vanguard
 #EXTVLCOPT:http-user-agent=googleusercontent
 #EXTVLCOPT:http-referrer=https://twitter.com/
@@ -86820,6 +87082,8 @@ https://pixeldrain.com/api/file/uxYmq84i?download
 #EXTVLCOPT:http-referrer=https://pixeldrain.com/u/iHoV2aap
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://pixeldrain.com/api/file/iHoV2aap?download
+#EXTINF:-1 tvg-name="VIZYON 58" group-title="Diğer",VIZYON 58
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51102
 #EXTINF:-1 tvg-logo="https://img.fullhdfilmizlesene.life/poster/film/voice-of-shadows-9326.jpg" tvg-name="Voice of Shadows" group-title="Diğer",Voice of Shadows
 https://watch.trplayer.com/watch/J4HEB7OS
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/052dc79a521d04cd94ce98c6fe0e3bf2.jpg" tvg-name="Vol-i" group-title="Diğer",Vol-i
