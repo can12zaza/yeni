@@ -3,11 +3,16 @@
   "matched": 98,
   "not_found": 94,
   "source_count": 6,
-  "candidate_count": 37266,
-  "indexed_channels": 25230,
+  "candidate_count": 37267,
+  "indexed_channels": 25231,
   "timeout": 15,
   "max_candidates_per_channel": 20,
-  "source_errors": [],
+  "source_errors": [
+    {
+      "source": "https://raw.githubusercontent.com/iskader/rec__full/refs/heads/main/rec__full.m3u",
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    }
+  ],
   "channels": [
     {
       "name": "TRT 4K",
@@ -2247,17 +2252,11 @@
       "name": "A NEWS",
       "category": "Uluslararası",
       "status": "working",
-      "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197239&extension=ts&play_token=xp5X57KHYf",
+      "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197271&extension=ts&play_token=Nx8VX4UaJj",
       "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
       "attempts": [
         {
           "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197271&extension=ts&play_token=Nx8VX4UaJj",
-          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
-          "ok": false,
-          "reason": "HTTPError"
-        },
-        {
-          "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197239&extension=ts&play_token=xp5X57KHYf",
           "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
           "ok": true,
           "reason": "http-200"
